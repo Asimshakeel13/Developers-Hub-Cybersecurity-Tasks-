@@ -1,0 +1,20 @@
+# Dependency folders (too large for GitHub)
+node_modules/
+frontend/node_modules/
+
+# Local Database files (contains unhashed old data)
+*.sqlite
+*.sqlite-journal
+
+# Build folders (generated code)
+build/
+dist/
+
+# Logs and Environment
+*.log
+security.log
+.env
+
+# OS specific files
+.DS_Store
+Thumbs.db
